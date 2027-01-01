@@ -1,0 +1,10 @@
+build/
+toolchain/
+__pycache__/
+*.pyc
+android_box/downloaded_apks/
+android_box/downloaded_games/
+tests/previews/
+*.bin
+*.iso
+*.chd

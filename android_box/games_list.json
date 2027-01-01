@@ -1,0 +1,39 @@
+{
+  "android_paths": {
+    "ps1": "/sdcard/ROMs/PS1",
+    "psp": "/sdcard/ROMs/PSP",
+    "retroarch_playlists": "/sdcard/RetroArch/playlists",
+    "playlist_name": "Football - Android Box.lpl"
+  },
+  "games": [
+    {
+      "name": "Super Strike 27 (PS1 Homebrew)",
+      "system": "ps1",
+      "source": "local",
+      "path": "games/SuperStrike27.chd",
+      "alt_path": "../dist/SuperStrike27.chd",
+      "label": "Super Strike 27 (PS1 Homebrew)",
+      "enabled": true
+    },
+    {
+      "name": "WE2002 M15 Mod (bản tự mod từ ROM hợp pháp của bạn)",
+      "system": "ps1",
+      "source": "local",
+      "path": "../we2002_mod_kit/output/WE2002_M15_Mod.chd",
+      "alt_path": "../we2002_mod_kit/output/WE2002_M15_Mod.cue",
+      "label": "Winning Eleven 2002 (Mod)",
+      "enabled": true,
+      "optional": true
+    },
+    {
+      "name": "Ví dụ game homebrew/backup cá nhân tải qua link HTTPS trực tiếp",
+      "system": "psp",
+      "source": "url",
+      "url": "https://example.com/your-legal-homebrew-game.iso",
+      "filename": "my_homebrew.iso",
+      "sha256": "",
+      "label": "My PSP Homebrew",
+      "enabled": false
+    }
+  ]
+}

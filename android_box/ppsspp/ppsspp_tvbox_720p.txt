@@ -1,0 +1,20 @@
+# Cấu hình khuyên dùng cho PPSSPP 1.20.4 trên Android 10 (arm64-v8a, 4 GB RAM)
+# Chỉnh trong Settings -> Graphics (hoặc file PSP/SYSTEM/ppsspp.ini)
+
+[Graphics]
+# 0 = OpenGL ES (ổn định nhất trên TV Box đời cũ/Allwinner/RK3318)
+# 3 = Vulkan (nhanh hơn, mượt hơn NẾU driver Vulkan của box chạy ổn không crash)
+GraphicsBackend = 0
+# 2 = 2x PSP (~960x544), 3 = 3x PSP (~1440x816 -> nét trên TV 720p/1080p)
+InternalResolution = 2
+FrameSkip = 0
+AutoFrameSkip = False
+BufferGraphics = True
+TextureFilter = 1
+AnisotropyLevel = 2
+# Tắt bớt hiệu ứng nặng nếu thấy tụt FPS khi đông cầu thủ trước khung thành:
+SplineBezierQuality = 1
+
+# Lưu ý 2 người chơi trên PPSSPP:
+# - Game bóng đá PSP (như PES 2013/2014 PSP) là máy cầm tay 1 người/1 màn hình (chỉ đá 2 người qua Ad-Hoc Wi-Fi giữa 2 máy khác nhau).
+# - Để 2 người ngồi chung 1 TV + 2 tay cầm đá vui nhất, hãy dùng RetroArch (PS1 WE2002 Mod hoặc Super Strike 27)!
