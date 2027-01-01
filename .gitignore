@@ -8,3 +8,5 @@ tests/previews/
 *.bin
 *.iso
 *.chd
+!release/*.bin
+!release/*.chd

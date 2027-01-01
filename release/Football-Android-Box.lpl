@@ -1,0 +1,19 @@
+{
+  "version": "1.5",
+  "default_core_path": "DETECT",
+  "default_core_name": "DETECT",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "sort_mode": 0,
+  "items": [
+    {
+      "path": "/storage/emulated/0/ROMs/PS1/SuperStrike27.chd",
+      "label": "Super Strike 27 (PS1 Homebrew)",
+      "core_path": "DETECT",
+      "core_name": "DETECT",
+      "crc32": "00000000|crc",
+      "db_name": "Football - Android Box.lpl"
+    }
+  ]
+}

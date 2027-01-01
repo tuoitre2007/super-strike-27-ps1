@@ -8,12 +8,15 @@ Game bóng đá 3D tự viết cho **PlayStation 1 (PS1)** bằng **PSn00bSDK v0
 - **2 tay cầm:** Chơi 1 người vs AI hoặc người chơi 2 vào trực tiếp
 - **100% homebrew tự viết** — không chứa ROM thương mại hay BIOS có bản quyền.
 
-## Tải bản phát hành `v1.0.0`
+## Tải trực tiếp (`v1.0.0`)
 
-Vào trang **[Releases → v1.0.0](https://github.com/tuoitre2007/super-strike-27-ps1/releases/tag/v1.0.0)** để tải trực tiếp:
+Tất cả file build sẵn nằm trong thư mục **[`release/`](release/)**:
 
-- **`SuperStrike27.chd`** (~105 KB) — khuyến nghị cho **RetroArch (`SwanStation` / `PCSX-ReARMed`)** và **DuckStation** (1 file duy nhất, nén lossless đã verify SHA-1).
-- **`SuperStrike27.bin` + `SuperStrike27.cue`** (~2.6 MB) — ảnh đĩa Mode2/2352 thô.
+- **`SuperStrike27.chd`** (~105 KB) — khuyến nghị cho **RetroArch (`SwanStation` / `PCSX-ReARMed`)** và **DuckStation** (1 file duy nhất, nén lossless đã verify SHA-1):
+  `https://raw.githubusercontent.com/tuoitre2007/super-strike-27-ps1/main/release/SuperStrike27.chd`
+- **`SuperStrike27.bin`** (~2.6 MB) + **`SuperStrike27.cue`** — ảnh đĩa Mode2/2352 thô:
+  `https://raw.githubusercontent.com/tuoitre2007/super-strike-27-ps1/main/release/SuperStrike27.bin`
+  `https://raw.githubusercontent.com/tuoitre2007/super-strike-27-ps1/main/release/SuperStrike27.cue`
 - **`SwanStation.opt`** — cấu hình 720p (`3x`) + PGXP + tắt kiểm tra vùng.
 - **`PCSX-ReARMed.opt`** — cấu hình nhẹ 60 fps dự phòng.
 - **`SuperStrike27.png`** — ảnh bìa 480×360.
@@ -21,17 +24,13 @@ Vào trang **[Releases → v1.0.0](https://github.com/tuoitre2007/super-strike-2
 
 ## Cài nhanh lên Android Box qua ADB (không cần máy tính)
 
-1. Mở app **ADB Shell Terminal** trên điện thoại đã kết nối tới Android Box, chạy lệnh tạo thư mục + cấu hình + playlist + mở link tải `SuperStrike27.chd`:
+1. Mở app **ADB Shell Terminal** trên điện thoại đã kết nối tới Android Box, chạy lệnh mở link tải thẳng `SuperStrike27.chd` trên trình duyệt / Downloader của box:
 
 ```sh
-am start -a android.intent.action.VIEW -d "https://github.com/tuoitre2007/super-strike-27-ps1/releases/download/v1.0.0/SuperStrike27.chd"
+am start -a android.intent.action.VIEW -d "https://raw.githubusercontent.com/tuoitre2007/super-strike-27-ps1/main/release/SuperStrike27.chd"
 ```
 
-2. Sau khi trình duyệt / Downloader tải xong vào `/sdcard/Download/`, dán lệnh sau trong ADB Shell Terminal:
-
-```sh
-mkdir -p /sdcard/ROMs/PS1 /sdcard/ROMs/PSP /sdcard/RetroArch/system /sdcard/RetroArch/playlists /sdcard/RetroArch/config/SwanStation /sdcard/RetroArch/config/PCSX-ReARMed && mv /sdcard/Download/SuperStrike27.chd /sdcard/ROMs/PS1/SuperStrike27.chd && ls -lh /sdcard/ROMs/PS1
-```
+2. Sau khi box tải xong vào `/sdcard/Download/`, dán lệnh tạo cấu hình RetroArch + playlist + chuyển file vào `/sdcard/ROMs/PS1/` (xem lệnh 1 dòng đầy đủ trong hướng dẫn).
 
 3. Mở **RetroArch** → tải core **`SwanStation`** *(hoặc `PCSX ReARMed` nếu máy yếu)* → mở playlist **`Football - Android Box`** (hoặc `Load Content` → `/sdcard/ROMs/PS1/SuperStrike27.chd`).
 
